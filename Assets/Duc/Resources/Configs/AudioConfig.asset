@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea49f21cd6b58f1468a8148ab040a8e6, type: 3}
+  m_Name: AudioConfig
+  m_EditorClassIdentifier: 
+  defaultMusicClip: {fileID: 8300000, guid: 567248450947cf643825202ceb0802d2, type: 3}
+  soundEffects:
+  - name: button_click
+    clip: {fileID: 8300000, guid: 1d74818422b17af42a503ac4d1565a6a, type: 3}
+    description: Khi click button UI
+  - name: panel_open
+    clip: {fileID: 8300000, guid: 9a05ed872b884d044a103f45f4a0e736, type: 3}
+    description: "Khi m\u1EDF panel/popup"
+  - name: panel_close
+    clip: {fileID: 8300000, guid: ee1a6f6c29baa2d47ad55ebc76cebc27, type: 3}
+    description: "Khi \u0111\xF3ng panel/popup"
+  - name: train_select
+    clip: {fileID: 8300000, guid: 16a82677a34aff24993a6cf84bbe84b3, type: 3}
+    description: "Khi ch\u1ECDn train"
+  - name: train_cannot_move
+    clip: {fileID: 8300000, guid: ad533e7225cc76a49aaf7c967db90139, type: 3}
+    description: "Khi train kh\xF4ng th\u1EC3 di chuy\u1EC3n"
+  - name: ice_break
+    clip: {fileID: 8300000, guid: 14e8cbcb378db5741b60b9a6e6848522, type: 3}
+    description: "Khi ph\xE1 b\u0103ng train"
+  - name: ice_tap
+    clip: {fileID: 8300000, guid: 2456649b171e453408b4216b4b67792d, type: 3}
+    description: "Khi tap v\xE0o ice train (ch\u01B0a ph\xE1 xong)"
+  - name: hammer_use
+    clip: {fileID: 8300000, guid: 1d74818422b17af42a503ac4d1565a6a, type: 3}
+    description: " Khi s\u1EED d\u1EE5ng hammer boost"
+  - name: hammer_destroy
+    clip: {fileID: 8300000, guid: bfa39bd21f1aadb4dbc72efe84dc1205, type: 3}
+    description: "Khi train b\u1ECB ph\xE1 h\u1EE7y b\u1EDFi hammer"
+  - name: freeze_activate
+    clip: {fileID: 8300000, guid: 26a5cc5237b20284496c9bd3bca321e1, type: 3}
+    description: Khi activate freeze boost
+  - name: unlock
+    clip: {fileID: 8300000, guid: 37a805fbaaa74f64987d9121455d238f, type: 3}
+    description: "Khi m\u1EDF kh\xF3a lock train"
+  - name: key_collect
+    clip: {fileID: 8300000, guid: 16359b970235fdc4d8e1f3f45b9ada4f, type: 3}
+    description: Khi collect key train
+  - name: tunnel_enter
+    clip: {fileID: 8300000, guid: 9f02424547cfa63489e98025c2447ff8, type: 3}
+    description: "Khi train v\xE0o tunnel"
+  - name: tunnel_complete
+    clip: {fileID: 8300000, guid: 5ac1cedd1ab23344485657b9933272b7, type: 3}
+    description: "Khi ho\xE0n th\xE0nh cluster v\xE0o tunnel"
+  - name: win
+    clip: {fileID: 8300000, guid: a5491ebf3d331e241bcaeed1d277f595, type: 3}
+    description: "Khi th\u1EAFng"
+  - name: lose
+    clip: {fileID: 8300000, guid: ec6d149a07152d445b6db8abbab2ca11, type: 3}
+    description: Khi thua
+  - name: time_warning
+    clip: {fileID: 8300000, guid: bf81037d0b0dcf94dbd3959fcafeb872, type: 3}
+    description: "Khi th\u1EDDi gian s\u1EAFp h\u1EBFt (v\xED d\u1EE5: < 10 gi\xE2y)"
+  - name: boost_purchase
+    clip: {fileID: 8300000, guid: 16a82677a34aff24993a6cf84bbe84b3, type: 3}
+    description: "Khi mua boost th\xE0nh c\xF4ng"
+  - name: boost_denied
+    clip: {fileID: 8300000, guid: 2456649b171e453408b4216b4b67792d, type: 3}
+    description: "Khi kh\xF4ng \u0111\u1EE7 coin \u0111\u1EC3 mua"
+  - name: coin_collect
+    clip: {fileID: 8300000, guid: 3c37a3a3a0c6cfe4d8629851b5b89571, type: 3}
+    description: "Khi nh\u1EADn coin"
+  - name: coin_spend
+    clip: {fileID: 8300000, guid: 09b58c8bcbec0e94ba4b39b0c5019e20, type: 3}
+    description: "Khi ti\xEAu coin"
+  - name: mission_popup
+    clip: {fileID: 8300000, guid: ee0b255e37639e34eae5a66b12a0bf72, type: 3}
+    description: "Khi mission popup xu\u1EA5t hi\u1EC7n"
+  - name: keep_playing_show
+    clip: {fileID: 8300000, guid: ef176f7f7916dea4b82a27addc5ea767, type: 3}
+    description: "Khi hi\u1EC7n panel keep playing"
+  - name: node_select
+    clip: {fileID: 8300000, guid: c2292a8045ab6d948a7cf9404365dde5, type: 3}
+    description: "Khi hi\u1EC7n panel keep playing"
+  - name: hidden_open
+    clip: {fileID: 8300000, guid: 520d5295c25ae714db1090b2c2bcab22, type: 3}
+    description: "Khi hi\u1EC7n panel keep playing"
+  - name: panel_open
+    clip: {fileID: 8300000, guid: 520d5295c25ae714db1090b2c2bcab22, type: 3}
+    description: "Khi hi\u1EC7n panel keep playing"
+  - name: tutorial_boost
+    clip: {fileID: 8300000, guid: d2013f824db8dd64db248eeff77df3ce, type: 3}
+    description: 
+  - name: level_start
+    clip: {fileID: 8300000, guid: e58cd628b7abca64e9e20c955fdce39e, type: 3}
+    description: 

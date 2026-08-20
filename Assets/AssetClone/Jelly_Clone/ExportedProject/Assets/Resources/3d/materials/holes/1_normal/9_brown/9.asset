@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32b5d4f7d2726279c52c45935860fab, type: 3}
+  m_Name: 9
+  m_EditorClassIdentifier:
+  holeRimColor: {fileID: 2100000, guid: 6c02f082dff1b45439eb7790cb906138, type: 2}
+  holeRimColorSart: {fileID: 2100000, guid: 3dc684756139bc641af422cb60d040e1, type: 2}
+  holeDeepColor: {fileID: 2100000, guid: f409f79fcbbef744d8c67ed906f4330b, type: 2}
+  holeGlow: {fileID: 2100000, guid: 1f9dd3d84e4fe2940858232e9a8a7b6c, type: 2}
+  holeGlowLight: {fileID: 2100000, guid: 0c264cf9fa131144d864b56f830ae55d, type: 2}
+  jellyNormal: {fileID: 2100000, guid: bdaa7182ed5ee334b9c8fd94c2b9eb68, type: 2}
+  jellySart: {fileID: 2100000, guid: 3e4484068353c0f41ab9e697586d3548, type: 2}

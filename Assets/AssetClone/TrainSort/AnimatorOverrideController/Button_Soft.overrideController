@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Button_Soft
+  m_Controller: {fileID: 9100000, guid: 1d5afa45c0c101b4797b76dbb8ea4c92, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d54ef3c6ada718647b09b0cf2db14b11, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1d115cd3a832f8a4cb3124d5e89b559e, type: 2}
